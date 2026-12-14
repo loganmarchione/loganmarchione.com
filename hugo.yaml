@@ -32,10 +32,10 @@ module:
   imports:
     # https://github.com/adityatelange/hugo-PaperMod/issues/1796
     - path: github.com/adityatelange/hugo-PaperMod
-      version: 118119693d8b5ac211b939775678310973bcb232
+      version: e7295f36c2a2746245332ee57c06ff99afb64e98
     # https://github.com/gohugoio/hugo/issues/14010
     - path: github.com/foo-dogsquared/hugo-mod-simple-icons
-      version: 3a882159631a1b0b7dafabb94dcc2fc9a7426d7c
+      version: 9ff1e40fb47c3710a5168eb89660f35fc5271b7c
     - path: github.com/loganmarchione/homelab-svg-assets
       version: "0.5.0"
       mounts:
@@ -113,16 +113,12 @@ params:
         hiddenInSingle: false
         linkFullImages: false
 
-    # for search
-    # https://fusejs.io/api/options.html
-    fuseOpts:
-        isCaseSensitive: false
-        shouldSort: true
-        location: 0
-        distance: 1000
-        threshold: 0.4
-        minMatchCharLength: 0
-        keys: ["title", "permalink", "summary", "content"]
+    search:
+      fields: ["title", "categories", "content"]
+      contentLength: 0
+      limit: 20
+      caseSensitive: false
+      fuzzy: true
 
 menu:
     main:
