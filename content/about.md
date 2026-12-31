@@ -8,7 +8,7 @@ ShowToc: true
 
 # Hello, World! 👋
 
-My name is Logan Marchione and I'm a Sr. Software Engineer on the Platform team at [Rapid7](https://github.com/rapid7). This is my space on the web to learn about the internet, crypto{graphy,currency}, Linux, hosting, code, etc... 
+My name is Logan Marchione and I'm a Senior Site Reliability Engineer at [Autodesk](https://www.autodesk.com/). This is my space on the web to learn about the internet, crypto{graphy,currency}, Linux, hosting, code, etc... 
 
 ![profile pic](/assets/misc/profile_pic_head_triangula_300.svg#center)
 
